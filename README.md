@@ -1,8 +1,8 @@
 # Fine Day
 
-**What did Opus III make available in 1992 that someone else could use decades later?**
+**When a performance becomes someone else’s starting point, what did it add?**
 
-A few plain words and a simple melody have a forty-year history of reinterpretation. But count the paths in the table below. Orbital and Skrillex & Boys Noize both lead back to the same recording. Two uses of one performance tell us less about the fertility of the poem than two independent returns to the page would.
+A few plain words and a simple melody have a forty-year history of reinterpretation. But count the paths in the table below. Orbital and Skrillex & Boys Noize both lead back to the same recording. A second route leads from Miss Jane back to Jane’s 1983 vocal. That gives us evidence for the reuse of two recorded voices. Neither branch tells us how often someone would independently return to the page.
 
 **The reason a work survives can change along the way. What makes it worth passing on may itself be created somewhere along the way.**
 
@@ -16,10 +16,11 @@ The most revealing possibility is that a poem helped bring into existence a soun
 | Opus III · *It’s a Fine Day* (1992) | [Kirsty Hawkshaw’s account for DJ Mag](https://www.youtube.com/watch?v=C7g4k-QkNzs) describes recording her own interpretation. The words crossed into a different voice. |
 | Orbital · *Halcyon* | [Orbital describes reversing a sample](https://www.youtube.com/watch?v=qHJAafdGYHE) from Opus III. The exact excerpt remains to be verified for this version. |
 | Orbital · *Halcyon + On + On* (1993) | [Orbital’s album listing](https://www.orbitalofficial.com/discography/orbital-2-brown-album/) identifies the version that prompted this comparison. [The official recording notes](https://www.youtube.com/watch?v=mNjmGuJY5OE) credit the Opus III source. Log this version separately from *Halcyon*. |
+| Miss Jane · *It’s a Fine Day* (1998–99) | [1998 release listings](https://www.chartsurfer.de/artist/miss-jane/it-s-a-fine-day-song_fccpg.html) document the Italian single. [Hit Music, 30 October 1999, p. 19](https://www.worldradiohistory.com/UK/Hit-Music/1999/Hit-Music-1999-10-30.pdf#page=19) reports that the UK entry samples Jane’s original vocal. Check each earlier mix separately. |
 | Kirsty Hawkshaw · *Fine Day* (James Holden Remix, 2002) | [Mainline’s UK release listing](https://www.htfr.com/kirsty-hawkshaw-fine-day-remixes-mainline) identifies the 8:12 mix. Whether it uses the same vocal take as Opus III remains open here. |
 | Skrillex & Boys Noize · *Fine Day Anthem* (2023) | [Release credits](https://www.youtube.com/watch?v=4uGGhQU6ahM) name Opus III on vocals. [Release coverage](https://edm.com/music-releases/skrillex-boys-noize-fine-day-anthem/) identifies the 1992 recording as the sample source. |
 
-The first check is historical. Trace the refrain separately through Jane, Opus III and each Orbital version. For each, record the edition, passage, source and uncertainty. Distinguish a shared melodic figure, a new performance and reuse of the same recorded sound. Until that is done, who introduced the figure remains open. A remix credit alone cannot settle it.
+The first check is historical. Begin with Jane. [A retrospective account](https://talkaboutpopmusic.com/2019/06/03/songwriters-edward-barton-it-really-is-a-fine-day/) describes Opus III using a verse and chorus. That leaves open whether the same wordless figure was present in 1983. Trace the refrain separately through Jane, Opus III and each Orbital version. For each, record the edition, passage, source and uncertainty. Distinguish a shared melodic figure, a new performance and reuse of the same recorded sound. Until that is done, who introduced the figure remains open. A remix credit alone cannot settle it.
 
 ## Three explanations that can coexist
 
@@ -49,7 +50,7 @@ This distinction matters to anyone scouting talent or choosing a research direct
 
 **Do readers agree about the scene and disagree about the speaker?** Jane’s delivery can sound like an outsider reporting an ordinary human ritual. The simplest question is whether readers hear that distance before anyone sings.
 
-Start with the written text and several plain descriptions matched for length, subject and reading difficulty. Hide titles and authors. Ask unfamiliar readers what happens, then how the speaker seems to feel and what led them there. Collect free responses before suggesting emotions. Record uncertainty separately. A reader with no interpretation differs from two confident readers who disagree.
+Start with the written text and several plain descriptions matched for length, subject, reading difficulty, line breaks and repetition. Hide titles and authors. Ask unfamiliar readers what happens, then how the speaker seems to feel and what led them there. Collect free responses before suggesting emotions. Record uncertainty separately. A reader with no interpretation differs from two confident readers who disagree.
 
 Before collection, fix the event and attitude coding rules. Have independent coders blind to the hypothesis label the answers. Compare the fraction of reader pairs agreeing on events and disagreeing on attitude for each text. Report both components separately and resample readers rather than treating overlapping pairs as independent.
 
@@ -57,6 +58,6 @@ If the poem looks ordinary on both measures, weaken the explanation based on the
 
 ## The harder question
 
-**Can an intermediate work improve what the next creator can accomplish on a task the first creator never saw?** The [model and proposed comparisons](MODEL.md) distinguish the value of the finished work, the advantage of inheriting it, and the cost of making it. The [adjacent notes](NOTES.md) retain the separate questions about perception, movement and the earlier mathematical conjectures.
+**Can an intermediate work improve what the next creator can accomplish on a task the first creator never saw?** A song can already carry its text. Giving the next creator a separate copy of the words may accomplish nothing even if the words do all the work. The [four-cell pilot](MODEL.md#primary-pilot) asks how much each work gains or loses when handed on as a rendition. The [adjacent notes](NOTES.md) retain the separate questions about perception, movement and the earlier mathematical conjectures.
 
 Status · Research proposal. No experiment has run. The historical examples motivated the questions and cannot independently validate them.

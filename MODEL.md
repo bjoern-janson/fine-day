@@ -4,40 +4,33 @@
 
 Imagine a singer who would never have recorded a particular refrain without a poem. A later producer could use that refrain without ever seeing the poem. Removing the poem **before recording** might change everything. Removing it **after recording** might change nothing.
 
-That is the distinction between helping a useful intermediate come into existence and remaining necessary to use it. It also suggests two different ways to be wrong. The producer’s independence from the text cannot erase its earlier role. A documented line of descent cannot establish that another starting point would have worked any worse.
+A rendition may deliver the entire text. Withholding the page leaves the words available through the voice. The experiment manipulates access to artifacts. Which information they carry requires a separate check.
 
-## Run the comparison at both moments
+## Primary pilot
 
-Use unfamiliar works available for study. Select matched alternatives in advance. Repeat across independent works and creators. Historical recordings motivate this design. We cannot rerun 1983.
+**Does passing on a rendition change the relative usefulness of two starting works?** Use unfamiliar, matched works $x$ and $b$ chosen before seeing outcomes. Repeat across work pairs. The historical examples motivate the design.
 
-1. **Before creation.** Randomly assign creators a source $x$ or matched alternative $b$. Give both groups the same initial brief and budget. Keep every attempt, including failures. Call their outputs $Y_x$ and $Y_b$. Score immediate appeal separately.
-2. **Change the objective.** Draw a new brief from a previously fixed set hidden from the first creators. For example, the first task might favor an intimate interpretation and the next might require material suitable for collective movement. Use new participants who cannot consult the first creators.
-3. **After creation.** For each source and rendition, randomly assign independent second creators to the four conditions below. Equalize time, tools and number of attempts. Use anonymous materials. Conceal popularity, ancestry and prior ratings. Log exposure, access costs and prior familiarity.
-4. **Evaluate.** Blind assessors to condition. Use the same tasks and scoring rules across arms. Estimate uncertainty across independent starting works and first creators. Ten descendants of one recording still share one parent.
+1. Randomly assign first creators to a work under a common brief and budget. Keep every attempt. Rate the immediate appeal of the work they produce separately.
+2. Draw a second brief from a fixed set hidden from the first creators. For example, an intimate first interpretation might precede a task requiring collective movement. Balance the same second briefs across all four cells.
+3. Within each brief, randomly assign fresh creators to one work and one form. Give them only the source or only a randomly allocated rendition. Equalize time, tools and attempts. Hide popularity, provenance and prior ratings. Record familiarity. Each assignment yields one final submission. Count missing handoffs and missing submissions as failures and report their frequencies.
+4. **Primary outcome.** Before collection, fix a rubric and pass threshold for each brief. Independent judges unaware of assignment score how well the final submission serves that brief. A submission passes when its median rating meets the threshold. Each $M$ is the probability of passing, estimated by averaging these binary outcomes with equal weight per brief and equal weight per first-stage assignment within the rendition arm. Use balanced replication. Report uncertainty across work pairs and first creators, keeping repeated uses of one rendition together.
 
-| Second creator receives | Mean score | Question |
-|---|---|---|
-| Brief alone | $M_{00}$ | What can creators already do? |
-| Source alone | $M_{10}$ | How useful is direct access? |
-| Rendition alone | $M_{01}$ | Can the intermediate carry value forward on its own? |
-| Source and rendition | $M_{11}$ | Does access to both help or distract? |
+| Starting work | Source alone | Rendition alone | Change |
+|---|---|---|---|
+| $x$ | $M_{10}(x)$ | $M_{01}(x)$ | $D(x)=M_{01}(x)-M_{10}(x)$ |
+| $b$ | $M_{10}(b)$ | $M_{01}(b)$ | $D(b)=M_{01}(b)-M_{10}(b)$ |
 
-Run this table for both starting conditions. Let $M_{ij}(x)$ average over first creators, second creators and hidden briefs when the initial source was $x$. The brief stays fixed across the four conditions for each task. Score a failed handoff under a prespecified fallback rule and report the failure rate.
+The subscripts mark access to a separate source and a rendition, respectively. The primary contrast is the difference in gains on the probability scale.
 
-| Contrast | Interpretation |
-|---|---|
-| $M_{01}(x)-M_{01}(b)$ | Does the initial choice matter downstream when the second creator sees only the rendition? |
-| $M_{11}(x)-M_{01}(x)$ | Once a rendition exists, how much does restoring direct access to the source help? |
-| $M_{11}(x)-M_{10}(x)$ | Does inheriting a rendition help someone who already has the source? |
-| $M_{11}-M_{10}-M_{01}+M_{00}$ | At this budget and on this score scale, do the two inputs help more together than their separate gains predict? |
+$$
+\delta = [M_{01}(x)-M_{10}(x)]-[M_{01}(b)-M_{10}(b)].
+$$
 
-**The revealing outcome** is a positive first contrast alongside a practically negligible second one. The initial choice still matters even though the next creator gains little from seeing it directly. Specify the smallest meaningful gain before collection and require a narrow uncertainty interval before claiming negligible benefit. A null result with wide uncertainty settles nothing.
-
-That pattern alone cannot tell us whether the words, melody or some other feature carried the effect. Compare independent renditions of the same work, then vary access to the suspected feature while holding the rest as steady as possible. If unrelated renditions work equally well, the useful contribution may be having any worked example.
+Report all four rates and both gains. If both renditions simply preserve the original success rates, the original advantage cancels. A positive contrast can also arise if $x$ loses 5 percentage points and $b$ loses 20. Both deteriorate even though $\delta$ is positive by 15 points. Conversely, equal gains of 20 points leave $\delta=0$ despite real improvement for both. Prespecify meaningful margins for each claim and inspect uncertainty and ceiling effects.
 
 ### Did the transformation change which source was worth choosing?
 
-Consider a hypothetical success rate on the same hidden briefs, using one fixed threshold and equal budgets for the second creators.
+Take B as $x$ and A as $b$. Consider a hypothetical success rate on the same hidden briefs, using one fixed threshold and equal budgets for the second creators.
 
 | Starting work | Source alone | Rendition alone |
 |---|---:|---:|
@@ -48,15 +41,34 @@ A selector choosing for immediate use prefers A. A selector choosing what to giv
 
 If every source benefits equally, the intermediate step may be useful but the original ranking still works. A reproducible reversal across unfamiliar creators and hidden briefs is more consequential. It means a selection rule that keeps only the best directly usable material can discard the most promising starting point **before it gets the chance to change**.
 
+## What did the rendition add?
+
+**Record what survived.** For every source–rendition pair, record the fraction of source words retained, how much independent listeners can recover, whether a melodic figure recurs, and whether the same recorded sound was reused. Mark unavailable evidence as unknown and features absent from the source as inapplicable. A written text has no vocal take. Preserve separate measurements rather than collapsing them into a single similarity score.
+
+**Test a rival explanation.** A rendition could help because it supplies the same words in a more convenient form. Have fresh creators receive either the rendition or a neutral reading of the same retained text, matched on medium, intelligibility, duration and access budget where feasible. Randomize access and score the same hidden briefs. If a neutral reading does just as well within a prespecified margin, the case for a benefit specific to the artistic treatment weakens. A difference still bundles several performance features. Vary one feature at a time to attribute the effect more narrowly. Retention is an outcome of the first stage, so matching on it after the fact alone cannot isolate causation.
+
+### Optional access conditions
+
+Add a brief-only arm $M_{00}$ and a source-plus-rendition arm $M_{11}$ only if the question concerns access to both artifacts. Use the same pass criterion.
+
+| Contrast | What it can tell us |
+|---|---|
+| $M_{01}(x)-M_{01}(b)$ | Which rendition group performed better? A copied source advantage could explain the entire difference. |
+| $M_{11}-M_{01}$ | Does an extra source copy help? A small effect can mean redundancy. |
+| $M_{11}-M_{10}$ | Does adding a rendition help someone already holding the source? |
+| $M_{11}-M_{10}-M_{01}+M_{00}$ | Do joint gains exceed the sum of separate gains on this scale? |
+
 ## What counts as improvement?
 
 **Immediate quality and future usefulness can move in opposite directions.** Plot both for every first-stage work. Test whether a rendition with modest immediate appeal repeatedly helps later creators on unseen tasks. Report concentration too. A single exceptional recording and a source that reliably supports many creators imply different strategies.
 
-**Charge for the intermediate.** The table above measures the advantage of inheriting work already done. In a separate comparison give the direct arm the entire two-stage budget. Include creation, handoff, search, licensing and evaluation in the accounting. If the advantage disappears, the intermediate may have moved work earlier. For repeated use, charge creation once across a declared number of independent tasks and compare with a direct arm allowed to reuse its own work too.
+**Charge for the intermediate.** The pilot measures the advantage of inheriting work already done. In a separate comparison give the direct arm the entire two-stage budget. Include creation, handoff, search, licensing and evaluation in the accounting. If the advantage disappears, the intermediate may have moved work earlier. For repeated use, charge creation once across a declared number of independent tasks and compare with a direct arm allowed to reuse its own work too.
 
 **Test the next generation.** A better second result is evidence of transfer. To ask whether the capacity to help others has itself improved, pass second outputs to fresh third creators on new hidden briefs. Compare with passing the first output directly, under equal total resources. Preserve randomized starting assignments and include failed branches. Score final collections once. Summing every descendant’s value would give shared ancestry and prolific copying undue credit.
 
-## Measuring gain
+## Secondary outcome for collections
+
+The pilot scores a single submission against one assigned brief. The following measure asks a separate question about breadth across a collection. It never enters the primary table.
 
 Fix a budget $B$ for a group of interpreters, including their number, time, tools and attempts. Let $Y_x$ be what they make with access to $x$. Compare equally resourced groups given a matched alternative $b$ or the same brief with no supplied work.
 
@@ -90,4 +102,4 @@ Start with comparable releases selected by year, format and initial reach **befo
 
 The key comparison is whether independent reinterpretations keep appearing or most branches depend on one widely circulated recording. The latter would shift attention toward the performance and its distribution. Both processes can operate in the same family.
 
-The broader question for teaching, talent scouting, AI and adaptive computation is whether a small example or representation changes what a larger system can find under the same budget. Test that transfer separately against a matched starting point. A finger snap, a useful idea and decades of cultural survival have different units, time horizons and causes. No result at one scale establishes the others.
+The broader question for teaching, talent scouting, AI and adaptive computation is whether a small example or representation changes what a larger system can find under the same budget. Test that transfer separately against a matched starting point. No result at one scale establishes the others.
