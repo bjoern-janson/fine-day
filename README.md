@@ -60,4 +60,10 @@ If the poem looks ordinary on both measures, weaken the explanation based on the
 
 **Can an intermediate work improve what the next creator can accomplish on a task the first creator never saw?** A song can already carry its text. Giving the next creator a separate copy of the words may accomplish nothing even if the words do all the work. The [four-cell pilot](MODEL.md#primary-pilot) asks how much each work gains or loses when handed on as a rendition. The [adjacent notes](NOTES.md) retain the separate questions about perception, movement and the earlier mathematical conjectures.
 
-Status · Research proposal. No experiment has run. The historical examples motivated the questions and cannot independently validate them.
+## Stopping point
+
+Research paused after the design stage. No experiment has run. The historical examples motivated the questions and cannot independently validate them.
+
+**One open distinction.** A rendition might preserve useful material, make it easier for a different group of people to use, or contribute something new. The same average gain could hide very different outcomes. In the [pilot](MODEL.md#primary-pilot), record relevant experience before assignment and compare which interpreters succeed with each form under the same budget. A gain concentrated among people who struggled with comparable written sources would make accessibility worth investigating. Establish that baseline on separate tasks.
+
+**First check on return.** Identify the precise Miss Jane edition before attributing a vocal. For example, [Dream Dance, Vol. 11, track 6](https://musicbrainz.org/release/cb5ede49-79a6-4630-8a5a-acc821c53970) lists “Radio Mix” and credits ATB separately. A title alone cannot connect an edition to the 1999 report. Keep remix credit, vocal source and the origin of the wordless refrain as separate questions.
