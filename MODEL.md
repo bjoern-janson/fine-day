@@ -1,61 +1,62 @@
-# What does a small input make possible?
+# Can a work acquire the capacity to generate more work?
 
-[Back to Fine Day](README.md) · Research hypotheses, 24 December 2026
+[Fine Day](README.md) · Proposed design, 24 December 2026
 
-A few words can prompt a singer to make a recording. A fragment of that recording can give another artist a new idea. A listener might recognize the song, imagine a scene, snap their fingers, or do none of these. Which part of the explanation belongs to the source, which to the receiver, and which to their particular encounter?
+Imagine a singer who would never have recorded a particular refrain without a poem. A later producer could use that refrain without ever seeing the poem. Removing the poem **before recording** might change everything. Removing it **after recording** might change nothing.
 
-## Familiar scene, uncertain speaker
+That is the distinction between helping a useful intermediate come into existence and remaining necessary to use it. It also suggests two different ways to be wrong. The producer’s independence from the text cannot erase its earlier role. A documented line of descent cannot establish that another starting point would have worked any worse.
 
-One reading of Jane’s delivery is that someone unfamiliar with human life is reporting what people do when the weather improves. The actions are ordinary. The distance between the observer and the people being observed feels strange. A dance arrangement could make that same distance feel euphoric, eerie, or both. This interpretation says nothing about Barton’s intent.
+## Run the comparison at both moments
 
-**A discriminating test.** Ask people unfamiliar with the work to describe the literal scene and separately infer the speaker’s attitude. Compare the written poem, Jane’s performance and Opus III across different groups. Include equally short, plain descriptions of everyday scenes. Use the same questions in every group and collect free responses before suggesting emotions.
+Use unfamiliar works available for study. Select matched alternatives in advance. Repeat across independent works and creators. Historical recordings motivate this design. We cannot rerun 1983.
 
-- Agreement about events alongside unusual disagreement about attitude, even on the page, would support the idea that the words leave room for interpretation.
-- If the disagreement appears only with Jane, look first at delivery. If it appears equally often in the comparison works, the contrast offers little explanation for why this poem endured.
-- Even a positive result leaves a further prediction to test. Under equal exposure, do works with this combination invite a wider range of valuable interpretations?
+1. **Before creation.** Randomly assign creators a source $x$ or matched alternative $b$. Give both groups the same initial brief and budget. Keep every attempt, including failures. Call their outputs $Y_x$ and $Y_b$. Score immediate appeal separately.
+2. **Change the objective.** Draw a new brief from a previously fixed set hidden from the first creators. For example, the first task might favor an intimate interpretation and the next might require material suitable for collective movement. Use new participants who cannot consult the first creators.
+3. **After creation.** For each source and rendition, randomly assign independent second creators to the four conditions below. Equalize time, tools and number of attempts. Use anonymous materials. Conceal popularity, ancestry and prior ratings. Log exposure, access costs and prior familiarity.
+4. **Evaluate.** Blind assessors to condition. Use the same tasks and scoring rules across arms. Estimate uncertainty across independent starting works and first creators. Ten descendants of one recording still share one parent.
 
-## What survives a transformation?
+| Second creator receives | Mean score | Question |
+|---|---|---|
+| Brief alone | $M_{00}$ | What can creators already do? |
+| Source alone | $M_{10}$ | How useful is direct access? |
+| Rendition alone | $M_{01}$ | Can the intermediate carry value forward on its own? |
+| Source and rendition | $M_{11}$ | Does access to both help or distract? |
 
-Start with a working description $x=(L,M,R,T,S)$ for language, melody, rhythm, timbre and associations. Identify the object first. A written poem has no recorded voice. Associations depend on the receiver and context, so write the last term as $S(x,r,e)$ when measuring it. The features can interact.
+Run this table for both starting conditions. Let $M_{ij}(x)$ average over first creators, second creators and hidden briefs when the initial source was $x$. The brief stays fixed across the four conditions for each task. Score a failed handoff under a prespecified fallback rule and report the failure rate.
 
-For a source $x$ and descendant $y$, keep separate records of:
-
-| Question | Possible observation |
+| Contrast | Interpretation |
 |---|---|
-| Did the creator use the source? | Credits, production account or documented sample |
-| What features remain? | A specified similarity measure $R_j(x,y)$ for each feature $j$ |
-| What can a listener recover? | Words understood and source matches relative to false matches |
-| What does it do for them? | Reported use, felt value, or a later choice to return |
+| $M_{01}(x)-M_{01}(b)$ | Does the initial choice matter downstream when the second creator sees only the rendition? |
+| $M_{11}(x)-M_{01}(x)$ | Once a rendition exists, how much does restoring direct access to the source help? |
+| $M_{11}(x)-M_{10}(x)$ | Does inheriting a rendition help someone who already has the source? |
+| $M_{11}-M_{10}-M_{01}+M_{00}$ | At this budget and on this score scale, do the two inputs help more together than their separate gains predict? |
 
-An exact reversal of a finite sequence is invertible. For $0 \leq t < N$,
+**The revealing outcome** is a positive first contrast alongside a practically negligible second one. The initial choice still matters even though the next creator gains little from seeing it directly. Specify the smallest meaningful gain before collection and require a narrow uncertainty interval before claiming negligible benefit. A null result with wide uncertainty settles nothing.
 
-$$
-(Fx)_t=x_{N-1-t}, \qquad F(Fx)=x.
-$$
+That pattern alone cannot tell us whether the words, melody or some other feature carried the effect. Compare independent renditions of the same work, then vary access to the suspected feature while holding the rest as steady as possible. If unrelated renditions work equally well, the useful contribution may be having any worked example.
 
-Anyone with the whole reversed sequence and the rule can recover every sample. A person hearing it once may recover few words. Selecting a fragment, processing it and mixing it with other sounds can discard information. The identity above applies only to reversal itself.
+### Did the transformation change which source was worth choosing?
 
-Lower similarity on one dimension need not predict lower value $V(y,r,e)$. One listening hypothesis for this family is that the voice can support drifting in Opus III, exploration in Holden, rhythmic absorption in *Fine Day Anthem*, and drifting again in *Halcyon + On + On*. These are illustrative readings. Repeated functions across very different recordings are as informative as changes.
+Consider a hypothetical success rate on the same hidden briefs, using one fixed threshold and equal budgets for the second creators.
 
-## When does perception become action?
+| Starting work | Source alone | Rendition alone |
+|---|---:|---:|
+| A | 60% | 65% |
+| B | 40% | 80% |
 
-The question arose from a literal finger snap during a discussion of patterns emerging from visual noise. It echoes an everyday puzzle in the expression “knee-slapper”. How does a perception or a thought recruit a movement? The anecdote leaves the trigger, timing and degree of intention unresolved. A video frame cannot establish whether a viewer detected structure, inferred it, or responded to the accompanying idea.
+A selector choosing for immediate use prefers A. A selector choosing what to give the first creator prefers B. The difference in gains is 35 percentage points in B’s favor. These numbers illustrate a rank reversal. They are invented, and they imply no cost advantage until the first stage is charged.
 
-For a receiver $r$ in state $s_t$, let $s_{t+1}=D_r(s_t,x_t,e_t)$. Compare the trajectories under input $x$ and a specified alternative $b$ at a chosen horizon $T$.
+If every source benefits equally, the intermediate step may be useful but the original ranking still works. A reproducible reversal across unfamiliar creators and hidden briefs is more consequential. It means a selection rule that keeps only the best directly usable material can discard the most promising starting point **before it gets the chance to change**.
 
-$$
-\Delta_T=d(s_T^{(x)},s_T^{(b)}).
-$$
+## What counts as improvement?
 
-A melody that brings back a childhood scene is a useful analogy. No description of the scene has to be encoded in the melody for it to change what the listener remembers. The receiver supplies memory, learned associations, energy and possible actions. A short cue can change which action comes next. In an experiment, estimate differences between randomized groups on a preselected observable, such as the probability of movement within a fixed window. The two possible trajectories of one encounter cannot both be observed. A large distance says nothing about benefit. The fictional extreme in [David Langford’s account of *BLIT*](https://ansible.uk/sfx/sfx255.html) illustrates that distinction. It provides no evidence of a real visual hazard.
+**Immediate quality and future usefulness can move in opposite directions.** Plot both for every first-stage work. Test whether a rendition with modest immediate appeal repeatedly helps later creators on unseen tasks. Report concentration too. A single exceptional recording and a source that reliably supports many creators imply different strategies.
 
-For a modest test, distinguish the urge to move, visible movement and timing relative to a beat. Ask about the urge after the observation window so the question itself does not prompt snapping. Compare ordinary listening with a quiet baseline and a rhythmically matched alternative. A response specific to the rhythm would tell us little about the words. [Witek et al. (2014)](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0094446) measured ratings of wanting to move and pleasure. Actual movement is a separate outcome.
+**Charge for the intermediate.** The table above measures the advantage of inheriting work already done. In a separate comparison give the direct arm the entire two-stage budget. Include creation, handoff, search, licensing and evaluation in the accounting. If the advantage disappears, the intermediate may have moved work earlier. For repeated use, charge creation once across a declared number of independent tasks and compare with a direct arm allowed to reuse its own work too.
 
-## What did the source contribute?
+**Test the next generation.** A better second result is evidence of transfer. To ask whether the capacity to help others has itself improved, pass second outputs to fresh third creators on new hidden briefs. Compare with passing the first output directly, under equal total resources. Preserve randomized starting assignments and include failed branches. Score final collections once. Summing every descendant’s value would give shared ancestry and prolific copying undue credit.
 
-Each descendant $y_i=f_i(x_i,e_i)$ can become a new input $x_j$. Its environment includes the interpreter, available tools and historical circumstances. A later artist may gain access to material that the first creator could never have supplied directly.
-
-A practical way to ask what survives is to give separate groups access to the text alone, a performance of the work, or an existing recorded fragment. Compare each with equally resourced controls in the same medium. This separates the opportunity to reinterpret a line from the opportunity to manipulate a particular sound. Record both what interpreters choose to keep and what later listeners recognize.
+## Measuring gain
 
 Fix a budget $B$ for a group of interpreters, including their number, time, tools and attempts. Let $Y_x$ be what they make with access to $x$. Compare equally resourced groups given a matched alternative $b$ or the same brief with no supplied work.
 
@@ -63,7 +64,7 @@ $$
 G_B(x;b)=\mathbb E[U(Y_x)]-\mathbb E[U(Y_b)].
 $$
 
-A blank brief tests the value of having a starting point. A comparable work tests whether this particular starting point helps. Random assignment makes those comparisons possible without expecting one person to forget a source.
+A brief without a source tests the value of having a starting point. A comparable work tests whether this particular starting point helps. Random assignment makes those comparisons possible without expecting one person to forget a source.
 
 One possible collection score uses fixed listening purposes $k$, weights $w_k$ summing to one and independent ratings $q_k(y)$ between zero and one.
 
@@ -73,18 +74,15 @@ $$
 
 With two equally weighted purposes, one excellent interpretation scoring $(1,0)$ gives $U=0.5$. A second identical one adds nothing. A second scoring $(0,1)$ raises the score to one. This deliberately rewards breadth and ignores additional good performances serving the same purpose. Report individual ratings and unexpected uses alongside it. Fix the categories before scoring so a favorite outcome cannot define its own success.
 
-### Two conjectures worth risking
+**Separate choosing from scoring.** The maximum above describes the target with true ratings. With noisy ratings, one panel chooses the best available example per purpose and a fresh panel scores those exact choices. Average the second panel’s scores using the fixed weights. This estimates the performance of that selection procedure. It can miss the true best example. Keep the candidate count and panel sizes equal, and report repeated splits separately from independent replications.
 
-**Efficiency.** Compare $G_B(x;b)/K_C(x)$ for positive description lengths under an agreed encoding $C$. Specify whether the input is text, a melody or a recording and what knowledge the decoder already has. A two-word title can retrieve a whole song from memory. Counting only the title would hide the cost of that memory. Report raw gains and check whether changing the encoding reverses the ranking.
+Plot gain against description length at a fixed budget. An alternative dominates if it offers at least as much gain at no greater length, with at least one strict improvement. See [why the original efficiency ratio fails](NOTES.md#description-length).
 
-**Room to work.** Too little structure may give no direction. Too much may crowd out invention. A candidate curve for expected collection value under constraint $c\in[0,1]$ is
+## Selection and search
 
-$$
-u(c)=u_0+A c^\alpha(1-c)^\beta,\qquad
-c^*=\frac{\alpha}{\alpha+\beta},\qquad A,\alpha,\beta>0.
-$$
+**Can taste anticipate reuse?** Ask independent selectors which unfamiliar works they enjoy and which they would develop. Collect choices before reasons. Deliberately include liked works passed over for development and less-liked works selected for it, plus both agreement groups. Within similar liking levels, test whether development choices predict downstream gain on held-out families. Mask those choices from creators. If there are too few disagreements, the two judgments cannot be separated reliably. Report sampling fractions and weight back to the original pool for population estimates.
 
-This curve builds in an interior peak and equal endpoint values. Vary the fraction of features interpreters must preserve under a fixed brief. Compare flat, monotone and unequal-endpoint alternatives on new works. A steady rise or fall would challenge the proposed optimum. Imposed constraints and the length of the source are different variables.
+**Can constraints help?** If every output allowed by a stricter brief is also allowed by a looser one, the best attainable score under the same objective cannot improve by restricting the set. A bounded creator may still find good options faster. Fix the source, vary only the required features at low, middle and high levels, and compare the fraction reaching a fixed quality threshold by a deadline. Test the middle against each end separately. Repeat with more time. A shrinking advantage would fit a search explanation. Changing the scoring rule between conditions would undermine that inference.
 
 ## What would explain forty years?
 

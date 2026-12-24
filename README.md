@@ -1,16 +1,12 @@
 # Fine Day
 
-**How can a few plain words and a simple melody keep giving people new ideas for forty years?**
+**What did Opus III make available in 1992 that someone else could use decades later?**
 
-In 1983, a poem by Edward Barton became an unaccompanied song. Forty years later, producers were still reworking it. One branch of the story even runs backwards.
+A few plain words and a simple melody have a forty-year history of reinterpretation. But count the paths in the table below. Orbital and Skrillex & Boys Noize both lead back to the same recording. Two uses of one performance tell us less about the fertility of the poem than two independent returns to the page would.
 
-**Working hypothesis.** The scene is easy to understand and the speaker is hard to read. A listener can picture an ordinary day almost immediately. Is the person describing it delighted, detached, lonely, or trying to reassure someone? Each performer can settle that question differently, or leave it open.
+**The reason a work survives can change along the way. What makes it worth passing on may itself be created somewhere along the way.**
 
-There is a catch. Orbital could work with the recorded voice even where a listener could no longer follow the words. What made the poem easy to reinterpret in 1992 may differ from what made a piece of the 1992 recording useful later. **The reason a work survives can change along the way.**
-
-A dance floor can be a place where poetry circulates. The analogy with oral tradition only goes so far. Someone can learn a phrase and sing it again, or a producer can carry the very same recorded voice into a new setting.
-
-[Research notes and mathematical model](MODEL.md) · [First comparisons](#two-ways-to-investigate)
+The most revealing possibility is that a poem helped bring into existence a sound that could travel without its words. [Orbital confirms the reversal](https://www.youtube.com/watch?v=qHJAafdGYHE). [NTS identifies the source passage](https://www.nts.live/artists/29079-opus-iii) for *Halcyon + On + On* as a wordless vocal refrain. That second claim needs passage-level verification. If correct, it was the choice of fragment that left out the words. Reversing it cannot tell us whether listeners lost access to the poem’s language.
 
 ## One work, several paths
 
@@ -18,12 +14,22 @@ A dance floor can be a place where poetry circulates. The analogy with oral trad
 |---|---|
 | Jane · *It’s a Fine Day* (1983) | [Groove’s 1994 profile of Barton](https://homepages.force9.net/king1/Barton/Media/Articles/1994-08-Groove-Article-EdwardBarton.htm) traces the poem to Hulme, Manchester, and describes Jane singing it unaccompanied. |
 | Opus III · *It’s a Fine Day* (1992) | [Kirsty Hawkshaw’s account for DJ Mag](https://www.youtube.com/watch?v=C7g4k-QkNzs) describes recording her own interpretation. The words crossed into a different voice. |
-| Orbital · *Halcyon* | [Orbital describes reversing a sample](https://www.youtube.com/watch?v=qHJAafdGYHE) from Opus III. Test whether listeners hear the connection when they cannot make out the words. |
+| Orbital · *Halcyon* | [Orbital describes reversing a sample](https://www.youtube.com/watch?v=qHJAafdGYHE) from Opus III. The exact excerpt remains to be verified for this version. |
 | Orbital · *Halcyon + On + On* (1993) | [Orbital’s album listing](https://www.orbitalofficial.com/discography/orbital-2-brown-album/) identifies the version that prompted this comparison. [The official recording notes](https://www.youtube.com/watch?v=mNjmGuJY5OE) credit the Opus III source. Log this version separately from *Halcyon*. |
 | Kirsty Hawkshaw · *Fine Day* (James Holden Remix, 2002) | [Mainline’s UK release listing](https://www.htfr.com/kirsty-hawkshaw-fine-day-remixes-mainline) identifies the 8:12 mix. Whether it uses the same vocal take as Opus III remains open here. |
 | Skrillex & Boys Noize · *Fine Day Anthem* (2023) | [Release credits](https://www.youtube.com/watch?v=4uGGhQU6ahM) name Opus III on vocals. [Release coverage](https://edm.com/music-releases/skrillex-boys-noize-fine-day-anthem/) identifies the 1992 recording as the sample source. |
 
-The rows above document selected branches. Chronology alone cannot tell us which recording a producer used. To study survival, [start with a cohort](MODEL.md#what-would-explain-forty-years) that includes equally simple works that attracted few or no later interpretations.
+The first check is historical. Trace the refrain separately through Jane, Opus III and each Orbital version. For each, record the edition, passage, source and uncertainty. Distinguish a shared melodic figure, a new performance and reuse of the same recorded sound. Until that is done, who introduced the figure remains open. A remix credit alone cannot settle it.
+
+## Three explanations that can coexist
+
+| Possibility | Evidence that would strengthen it |
+|---|---|
+| The work invites reinterpretation. | Independent performers starting with the text or melody repeatedly find different uses, even without hearing Opus III. |
+| A particular performance opened a new path. | With access and effort matched, the specific performance helps later creators more than another rendition of the same material. |
+| Circulation kept one version available. | Reuse follows exposure and access. The advantage shrinks when less familiar sources get equal opportunities. |
+
+A dance floor can be a place where poetry circulates. The oral tradition analogy has a limit. Learning a phrase and singing it again requires different resources from carrying the exact sound of someone else’s voice into a new setting.
 
 ## Vibes and hoping for the best
 
@@ -35,34 +41,22 @@ There are two uncertainties in the decision to pursue an idea.
 
 Consider the difference between singing a poem and reversing a recording of someone singing it. The second possibility depends on an earlier interpreter having made a particular recording. Each artist can leave the next one something new to work with. Nobody needs to foresee the whole sequence. The credits document those choices. They tell us little about how the artists reached them.
 
-## Where does the potential reside?
-
-Plain words and a simple melody may cost little to learn or pass on. A distinctive phrase could give the work a recognizable identity while leaving performers free to change how the day feels. The [first proposed comparison](MODEL.md#familiar-scene-uncertain-speaker) asks whether people agree about what happens but disagree about how the speaker feels.
-
-Another possibility is that much of what endured came from a particular performance, its circulation and the attention earlier success attracted. Once a recording becomes familiar, choosing it again can be rewarding precisely because others have already chosen it. We selected *Fine Day* for study because it survived. The many equally simple works that disappeared matter just as much to the explanation.
-
 There is experimental precedent for treating exposure as a competing explanation. [Salganik, Dodds and Watts (2006)](https://pubmed.ncbi.nlm.nih.gov/16469928/) found that social influence made success more unequal and less predictable in an artificial music market. Their outcome was downloads. Here the question is whether someone chooses to make something else.
 
 This distinction matters to anyone scouting talent or choosing a research direction. **Can we recognize potential before someone has developed it far enough to demonstrate its value?** Part of that value may only come into existence through the work of later collaborators. As more ideas become cheap to generate, deciding which ones deserve another person’s time may become the harder task.
 
-## Two ways to investigate
+## First study
 
-Start with recognition if the question is what a listener can perceive. Start with reuse if the question is what an interpreter can create. A listener can hear a resemblance between unrelated recordings, and an artist can build on a source that nobody in the audience recognizes.
+**Do readers agree about the scene and disagree about the speaker?** Jane’s delivery can sound like an outsider reporting an ordinary human ritual. The simplest question is whether readers hear that distance before anyone sings.
 
-### Can taste anticipate reuse?
+Start with the written text and several plain descriptions matched for length, subject and reading difficulty. Hide titles and authors. Ask unfamiliar readers what happens, then how the speaker seems to feel and what led them there. Collect free responses before suggesting emotions. Record uncertainty separately. A reader with no interpretation differs from two confident readers who disagree.
 
-Give independent selectors a set of unfamiliar short works under equal exposure. Ask separately which they enjoy and which they would give to someone else to develop. Record their choices before asking for reasons. Give each work, including those nobody picked, the same number of randomly assigned interpreters and the same time budget. Keep the rankings hidden from interpreters.
+Before collection, fix the event and attitude coding rules. Have independent coders blind to the hypothesis label the answers. Compare the fraction of reader pairs agreeing on events and disagreeing on attitude for each text. Report both components separately and resample readers rather than treating overlapping pairs as independent.
 
-Have independent listeners group the resulting interpretations by what they would use them for. Do the works selected for further development yield a wider range of uses than equally liked alternatives? If the selections add nothing beyond liking, this test gives no support to a distinct ability to spot that potential. If results vary sharply by interpreter, ask which pairings worked. Even a positive result would concern short-term reuse. Decades of cultural persistence remain a separate question.
+If the poem looks ordinary on both measures, weaken the explanation based on the words. In a second arm, use different participants for Jane and Opus III. A difference that appears only in the recordings shifts attention to performance. Those versions differ in several ways, so isolating delivery would require matched readings. Even a striking result says little about reuse until it predicts what later interpreters do.
 
-### How much of a poem can disappear before listeners stop recognizing it?
+## The harder question
 
-**Prediction.** Some listeners will connect *Halcyon* to Opus III without being able to recover the words. Others may recognize the words across Jane and Opus III while hearing a different emotional meaning.
+**Can an intermediate work improve what the next creator can accomplish on a task the first creator never saw?** The [model and proposed comparisons](MODEL.md) distinguish the value of the finished work, the advantage of inheriting it, and the cost of making it. The [adjacent notes](NOTES.md) retain the separate questions about perception, movement and the earlier mathematical conjectures.
 
-1. Before revealing the connection, ask listeners to describe what each recording makes them imagine or want to do. Record prior familiarity separately.
-2. Use Opus III as the reference. Assign each listener only one Orbital version to avoid teaching the connection through repetition. Present the other recordings in shuffled order alongside unrelated tracks with similarly airy voices and production. Hide titles and credits. Ask which share material with the reference, what gave it away, and whether any words were intelligible.
-3. Keep three observations separate for each response — perceived kinship, understood meaning and listening experience. Compare *Halcyon* with the unrelated tracks, especially among listeners unfamiliar with the releases.
-
-If listeners match *Halcyon* no more often than the unrelated tracks, the sample’s documented ancestry gives us little evidence of perceptible continuity. If they recognize the connection but describe different uses for the music, the work may retain its identity while changing its function.
-
-**Status.** The studies are proposals. None has run. These recordings differ in several ways at once, so this comparison alone cannot isolate the effect of reversal or explain why this particular poem endured.
+Status · Research proposal. No experiment has run. The historical examples motivated the questions and cannot independently validate them.
